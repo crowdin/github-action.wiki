@@ -23,7 +23,7 @@ files:
 
 Then create secrets `CROWDIN_PROJECT_ID` and `CROWDIN_PERSONAL_TOKEN` in your GitHub project: `Settings > Secrets`
 
-And finally create the workflow:
+And finally, create the workflow:
 
 ```yaml
 name: Crowdin Action
@@ -39,10 +39,10 @@ jobs:
     steps:
 
     - name: Checkout
-      uses: actions/checkout@v2
+      uses: actions/checkout@v4
 
     - name: crowdin action
-      uses: crowdin/github-action@1.4.7 # Please specify the latest version
+      uses: crowdin/github-action@v2
       with:
         upload_translations: true
         download_translations: true
